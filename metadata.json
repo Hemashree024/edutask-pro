@@ -1,0 +1,7 @@
+{
+  "name": "EduTask Pro",
+  "description": "A comprehensive Android-style student task manager featuring AI-powered study planning, focus timers, and progress analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
